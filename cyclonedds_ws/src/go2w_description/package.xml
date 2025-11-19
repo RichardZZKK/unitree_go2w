@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>go2w_description</name>
+  <version>0.0.1</version>
+  <description>Unitree Go2 robot description package for ROS 2</description>
+
+  <maintainer email="you@example.com">your_name</maintainer>
+  <license>BSD</license>
+
+  <!-- ROS2 使用 ament_cmake -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>robot_state_publisher</depend>
+  <depend>rviz</depend>
+  <depend>joint_state_publisher_gui</depend>
+  <depend>gazebo</depend>
+  <exec_depend>ros2launch</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <!-- 这行是给 Gazebo 的：告诉它模型在哪 -->
+    <gazebo_ros gazebo_model_path="${prefix}/.." />
+  </export>
+</package>
